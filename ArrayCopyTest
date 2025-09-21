@@ -1,0 +1,25 @@
+class ArrayCopy {
+     public int[] copyArray(int[] src) {
+        int[] dest = new int[src.length]; 
+         for (int i = 0; i < src.length; i++) {
+            dest[i] = src[i]; // copy element by element
+        }
+        System.out.println("Array copied successfully!");
+        return dest;
+    }
+}
+public class ArrayCopyTest {
+    public static void main(String[] args) {
+        int[] source = {10, 20, 30, 40, 50};
+       ArrayCopy arrCopy = new ArrayCopy();
+        int[] destination = arrCopy.copyArray(source);
+        System.out.print("Source Array: ");
+        for (int num : source) {
+            System.out.print(num + " ");
+  }
+        System.out.print("\nDestination Array: ");
+        for (int num : destination) {
+            System.out.print(num + " ");
+        }
+    }
+}
